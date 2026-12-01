@@ -4,10 +4,22 @@
   "author": "Alexis Santin",
   "php": "8.3",
   "categories": {
-    "dashboard": { "en": "Dashboard", "fr": "Tableau de bord" },
-    "lists": { "en": "Lists", "fr": "Listes" },
-    "theme": { "en": "Theme", "fr": "Thème" },
-    "email": { "en": "Email", "fr": "Emails" }
+    "dashboard": {
+      "en": "Dashboard",
+      "fr": "Tableau de bord"
+    },
+    "lists": {
+      "en": "Lists",
+      "fr": "Listes"
+    },
+    "theme": {
+      "en": "Theme",
+      "fr": "Thème"
+    },
+    "email": {
+      "en": "Email",
+      "fr": "Emails"
+    }
   },
   "extensions": [
     {
@@ -16,13 +28,17 @@
       "repo": "espocrm-live-dashlets",
       "category": "dashboard",
       "espocrm": "10.0.3",
-      "screenshot": { "src": "live-dashlets.png", "video": "live-dashlets.mp4", "width": 1440, "height": 648 },
+      "screenshot": {
+        "src": "live-dashlets.png",
+        "width": 1440,
+        "height": 648
+      },
       "en": {
         "tagline": "Key figures and goals that bring the dashboard to life, added in one click.",
         "points": [
           "A gallery of 16 ready-made indicators, previewed with your own data",
-          "Change against the previous period, as a badge and a curve",
-          "Click a tile to list the records behind the figure"
+          "Change against the previous period, with its curve",
+          "Next Actions and What happened: what to do, and what was done"
         ],
         "alt": "EspoCRM dashboard with Live Dashlets tiles"
       },
@@ -30,8 +46,8 @@
         "tagline": "Des chiffres clés et des objectifs qui donnent vie au tableau de bord, ajoutés en un clic.",
         "points": [
           "Galerie de 16 indicateurs prêts à l’emploi, vos vrais chiffres en aperçu",
-          "Évolution par rapport à la période précédente, en badge et en courbe",
-          "Un clic sur une tuile liste les fiches derrière le chiffre"
+          "Évolution par rapport à la période précédente, avec sa courbe",
+          "Deux tableaux d’activité : les prochaines actions et ce qui s’est passé"
         ],
         "alt": "Tableau de bord EspoCRM avec les tuiles Live Dashlets"
       }
@@ -42,7 +58,12 @@
       "repo": "espocrm-lucid-theme",
       "category": "theme",
       "espocrm": "10.0",
-      "screenshot": { "src": "lucid.png", "video": "lucid.mp4", "width": 1440, "height": 900 },
+      "screenshot": {
+        "src": "lucid.png",
+        "video": "lucid.mp4",
+        "width": 1440,
+        "height": 900
+      },
       "en": {
         "tagline": "Three light, readable themes: Lucid, Lucid Monochrome and Lucid Brut.",
         "points": [
@@ -68,7 +89,12 @@
       "repo": "espocrm-better-columns",
       "category": "lists",
       "espocrm": "10.0",
-      "screenshot": { "src": "better-columns.png", "video": "better-columns.mp4", "width": 1134, "height": 768 },
+      "screenshot": {
+        "src": "better-columns.png",
+        "video": "better-columns.mp4",
+        "width": 1134,
+        "height": 768
+      },
       "en": {
         "tagline": "Resize, auto-fit, reorder, pin and hide list view columns.",
         "points": [
@@ -121,7 +147,11 @@
       "repo": "espocrm-smart-filter",
       "category": "lists",
       "espocrm": "10.0.3",
-      "screenshot": { "src": "smart-filter.png", "width": 1243, "height": 578 },
+      "screenshot": {
+        "src": "smart-filter.png",
+        "width": 1243,
+        "height": 578
+      },
       "en": {
         "tagline": "A faster filter bar that shows what is actually filtered.",
         "points": [
@@ -147,25 +177,28 @@
       "repo": "espocrm-simple-mass-email",
       "category": "email",
       "espocrm": "10.0.3",
-      "screenshot": null,
-      "icon": "mail",
+      "screenshot": {
+        "src": "simple-mass-email.png",
+        "width": 1440,
+        "height": 900
+      },
       "en": {
-        "tagline": "Write and send a mass email from a single view.",
+        "tagline": "Write, test and send a mass email from one screen.",
         "points": [
-          "Send now, or schedule for later",
-          "Send from a personal account, within a 24-hour limit",
-          "Shared templates are never modified"
+          "Send now or later, right on the page",
+          "Attachments and existing templates, never modified",
+          "Send from your own mailbox, within a 24-hour limit"
         ],
-        "alt": ""
+        "alt": "Mass email form: subject and body on the left, target lists, when to send and the send buttons on the right"
       },
       "fr": {
-        "tagline": "Rédiger et envoyer un email groupé depuis une seule vue.",
+        "tagline": "Rédiger, tester et envoyer un email groupé depuis un seul écran.",
         "points": [
-          "Envoyer maintenant, ou planifier à une date",
-          "Envoi par un compte personnel, avec limite sur 24 h",
-          "Un modèle partagé n’est jamais modifié"
+          "Envoyer maintenant ou plus tard, directement sur la page",
+          "Pièces jointes et modèles existants, jamais modifiés",
+          "Envoi depuis votre propre boîte mail, avec une limite sur 24 h"
         ],
-        "alt": ""
+        "alt": "Formulaire d’email groupé : objet et corps à gauche, listes cibles, moment de l’envoi et boutons d’envoi à droite"
       }
     }
   ]
