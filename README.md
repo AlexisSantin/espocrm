@@ -5,9 +5,12 @@ Catalogue of Alexis Santin's EspoCRM extensions, in English (`/`) and French
 to the release ZIP and a link to the documentation.
 
 Versions, dates, ZIP links and the "Recent releases" list are read from each
-extension's latest GitHub release at build time. Publishing a release is enough:
-an hourly check rebuilds the site and deploys it when a page changed. The
-"What's new" and "Release notes" links always open the latest release.
+extension's latest GitHub release at build time. A scheduled check rebuilds the
+site and deploys it when a page changed. It is set to run every hour, but GitHub
+runs scheduled workflows on a best-effort basis: in practice only a few times a
+day. To publish a new release at once, run **Deploy site** by hand (Actions tab,
+or `gh workflow run deploy.yml -R AlexisSantin/espocrm`). The "What's new" and
+"Release notes" links always open the latest release.
 
 ## Layout
 
@@ -17,7 +20,7 @@ an hourly check rebuilds the site and deploys it when a page changed. The
 | `src/strings.mjs` | Interface texts, in English and French |
 | `src/assets/` | Stylesheet, script (filter and card animations), favicon, self-hosted Manrope and Inter fonts, screenshots and videos |
 | `scripts/build.mjs` | Generates `dist/` (no dependencies, Node 20+) |
-| `.github/workflows/deploy.yml` | Deploys to GitHub Pages on push and on demand; every hour, deploys only if the pages changed; builds pull requests without deploying them |
+| `.github/workflows/deploy.yml` | Deploys to GitHub Pages on push and on demand; on schedule (hourly in theory, a few times a day in practice), deploys only if the pages changed; builds pull requests without deploying them |
 
 ## Add or change an extension
 
