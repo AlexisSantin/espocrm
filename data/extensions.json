@@ -19,6 +19,10 @@
     "email": {
       "en": "Email",
       "fr": "Emails"
+    },
+    "records": {
+      "en": "Records",
+      "fr": "Fiches"
     }
   },
   "extensions": [
@@ -199,6 +203,36 @@
           "Envoi depuis votre propre boîte mail, avec une limite sur 24 h"
         ],
         "alt": "Formulaire d’email groupé : objet et corps à gauche, listes cibles, moment de l’envoi et boutons d’envoi à droite"
+      }
+    },
+    {
+      "slug": "history-icons",
+      "name": "History Icons",
+      "repo": "espocrm-history-icons",
+      "category": "records",
+      "espocrm": "10.0.3",
+      "screenshot": {
+        "src": "history-icons.png",
+        "width": 964,
+        "height": 602
+      },
+      "en": {
+        "tagline": "The envelope, calendar and phone buttons of the Activities panel, on the History panel too.",
+        "points": [
+          "Archive an email, log a meeting or a call in one click",
+          "Same forms and same access rights as the History menu",
+          "Works on every entity with a History panel"
+        ],
+        "alt": "Activities and History panels of an account, with the same envelope, calendar and phone buttons"
+      },
+      "fr": {
+        "tagline": "Les boutons enveloppe, calendrier et téléphone du panneau Activités, aussi sur le panneau Historique.",
+        "points": [
+          "Archiver un email, noter un rendez-vous ou un appel en un clic",
+          "Mêmes formulaires et mêmes droits d’accès que le menu de l’Historique",
+          "Sur toutes les entités qui ont un panneau Historique"
+        ],
+        "alt": "Panneaux Activités et Historique d’un compte, avec les mêmes boutons enveloppe, calendrier et téléphone"
       }
     }
   ]
