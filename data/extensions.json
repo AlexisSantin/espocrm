@@ -234,6 +234,36 @@
         ],
         "alt": "Panneaux Activités et Historique d’un compte, avec les mêmes boutons enveloppe, calendrier et téléphone"
       }
+    },
+    {
+      "slug": "quick-view",
+      "name": "Quick View",
+      "repo": "espocrm-quick-view",
+      "category": "lists",
+      "espocrm": "10.0.3",
+      "screenshot": {
+        "src": "quick-view.png",
+        "width": 964,
+        "height": 602
+      },
+      "en": {
+        "tagline": "One click on a row opens its quick view, and the quick view shows the whole record.",
+        "points": [
+          "Click the free space of a row, or its name if you prefer",
+          "Activities, History, Stream and relationships inside the quick view",
+          "The opened row joins the side panel like a tab"
+        ],
+        "alt": "Contact list with the quick view of Claire Morel open: her row joins the side panel like a tab, and the panel shows her fields, Activities, History and Stream"
+      },
+      "fr": {
+        "tagline": "Un clic sur une ligne ouvre son aperçu, et l’aperçu montre toute la fiche.",
+        "points": [
+          "Cliquer sur l’espace libre d’une ligne, ou sur son nom si vous préférez",
+          "Activités, Historique, Flux et relations dans l’aperçu",
+          "La ligne ouverte rejoint le panneau latéral comme un onglet"
+        ],
+        "alt": "Liste de contacts avec l’aperçu de Claire Morel ouvert : sa ligne rejoint le panneau latéral comme un onglet, et le panneau montre ses champs, Activités, Historique et Flux"
+      }
     }
   ]
 }
