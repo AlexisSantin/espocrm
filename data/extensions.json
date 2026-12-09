@@ -23,6 +23,10 @@
     "records": {
       "en": "Records",
       "fr": "Fiches"
+    },
+    "navigation": {
+      "en": "Navigation",
+      "fr": "Navigation"
     }
   },
   "extensions": [
@@ -263,6 +267,36 @@
           "La ligne ouverte rejoint le panneau latéral comme un onglet"
         ],
         "alt": "Liste de contacts avec l’aperçu de Claire Morel ouvert : sa ligne rejoint le panneau latéral comme un onglet, et le panneau montre ses champs, Activités, Historique et Flux"
+      }
+    },
+    {
+      "slug": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "repo": "espocrm-breadcrumbs",
+      "category": "navigation",
+      "espocrm": "10.0.3",
+      "screenshot": {
+        "src": "breadcrumbs.png",
+        "width": 964,
+        "height": 602
+      },
+      "en": {
+        "tagline": "A trail of the last screens you viewed at the top left, Administration pages and quick views included.",
+        "points": [
+          "Records, lists, Administration pages and quick views, one click away",
+          "The last 30 screens by day, as chips or plain text",
+          "Kept in your browser, access rights checked again"
+        ],
+        "alt": "Contact page with the trail at the top left (Field Manager · Contact, 2027 contract renewal, Emma Leroy) and its list open: the last screens of the day with their times"
+      },
+      "fr": {
+        "tagline": "Un fil d’Ariane des derniers écrans vus en haut à gauche, pages d’administration et aperçus compris.",
+        "points": [
+          "Fiches, listes, pages d’administration et aperçus, à un clic",
+          "Les 30 derniers écrans par jour, en pastilles ou en texte",
+          "Gardé dans votre navigateur, droits d’accès vérifiés à nouveau"
+        ],
+        "alt": "Fiche d’un contact avec le fil d’Ariane en haut à gauche (Field Manager · Contact, 2027 contract renewal, Emma Leroy) et sa liste ouverte : les derniers écrans du jour avec leurs heures"
       }
     }
   ]
