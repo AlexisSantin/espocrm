@@ -298,6 +298,36 @@
         ],
         "alt": "Fiche d’un contact avec le fil d’Ariane en haut à gauche (Field Manager · Contact, 2027 contract renewal, Emma Leroy) et sa liste ouverte : les derniers écrans du jour avec leurs heures"
       }
+    },
+    {
+      "slug": "linked-activities",
+      "name": "Linked Activities",
+      "repo": "espocrm-linked-activities",
+      "category": "records",
+      "espocrm": "10.0.3",
+      "screenshot": {
+        "src": "linked-activities.png",
+        "width": 964,
+        "height": 602
+      },
+      "en": {
+        "tagline": "Link a meeting, a call or a task to several records: each of them lists it in its Activities, History and Tasks panels.",
+        "points": [
+          "Two companies and an opportunity on the same meeting",
+          "Set up from one Administration page, removed cleanly when uninstalled",
+          "Access rights respected, field-level security included"
+        ],
+        "alt": "Meeting “Partnership review” with Paula Martin as parent, linked to the organizations Beta and Acme and to the opportunity Deal Acme"
+      },
+      "fr": {
+        "tagline": "Reliez un rendez-vous, un appel ou une tâche à plusieurs fiches : chacune l’affiche dans ses panneaux Activités, Historique et Tâches.",
+        "points": [
+          "Deux entreprises et une opportunité sur le même rendez-vous",
+          "Réglée depuis une page d’administration, retirée proprement à la désinstallation",
+          "Droits d’accès respectés, sécurité des champs comprise"
+        ],
+        "alt": "Rendez-vous « Partnership review » avec Paula Martin pour parent, relié aux organisations Beta et Acme et à l’opportunité Deal Acme"
+      }
     }
   ]
 }
