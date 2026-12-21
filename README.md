@@ -71,7 +71,7 @@ release.
 - The Manrope and Inter fonts are distributed under the SIL Open Font License
   (`src/assets/fonts/OFL-Manrope.txt`, `OFL-Inter.txt`).
 - The design (colours, fonts, header, buttons, footer) matches the homepage at
-  https://alexissantin.github.io/: change both together.
+  https://alexissantin.com/: change both together.
 - Each extension keeps its own license, shown on its card as GitHub detects it
   in the extension's repository. Once every extension has the same license, the
   list says so in one sentence.

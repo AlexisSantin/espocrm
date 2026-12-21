@@ -20,7 +20,7 @@ export const strings = {
       book: 'Free assessment',
     },
     switchTo: { href: 'fr/', label: 'Français', lang: 'fr', code: 'FR' },
-    homeHref: 'https://alexissantin.github.io/en/',
+    homeHref: 'https://alexissantin.com/en/',
     hero: {
       eyebrow: 'EspoCRM extensions',
       title: 'Extensions that make EspoCRM nicer to use every day.',
@@ -77,7 +77,7 @@ export const strings = {
     footer: {
       label: 'Footer',
       legal: 'Legal notice',
-      legalHref: 'https://alexissantin.github.io/en/legal-notice/',
+      legalHref: 'https://alexissantin.com/en/legal-notice/',
       line: 'Independent extensions, not affiliated with EspoCRM, Inc.',
       trademark: 'EspoCRM® is a registered trademark of EspoCRM, Inc.',
       source: 'Site source',
@@ -104,7 +104,7 @@ export const strings = {
       book: 'Diagnostic gratuit',
     },
     switchTo: { href: '../', label: 'English', lang: 'en', code: 'EN' },
-    homeHref: 'https://alexissantin.github.io/',
+    homeHref: 'https://alexissantin.com/',
     hero: {
       eyebrow: 'Extensions pour EspoCRM',
       title: 'Des extensions qui rendent EspoCRM plus agréable au quotidien.',
@@ -161,7 +161,7 @@ export const strings = {
     footer: {
       label: 'Pied de page',
       legal: 'Mentions légales',
-      legalHref: 'https://alexissantin.github.io/mentions-legales/',
+      legalHref: 'https://alexissantin.com/mentions-legales/',
       line: 'Extensions indépendantes, sans lien avec EspoCRM, Inc.',
       trademark: 'EspoCRM® est une marque déposée d’EspoCRM, Inc.',
       source: 'Code du site',
