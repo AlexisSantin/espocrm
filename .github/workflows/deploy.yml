@@ -45,9 +45,10 @@ jobs:
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
+          site="${SITE_URL/#http:/https:}"
           changed=false
           for page in "" "fr/"; do
-            if ! curl -sf "${SITE_URL%/}/${page}" -o deployed.html || ! cmp -s deployed.html "dist/${page}index.html"; then
+            if ! curl -sfL "${site%/}/${page}" -o deployed.html || ! cmp -s deployed.html "dist/${page}index.html"; then
               changed=true
             fi
           done

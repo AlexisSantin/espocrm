@@ -13,7 +13,9 @@ import { strings } from '../src/strings.mjs';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dist = path.join(root, 'dist');
 const data = JSON.parse(await readFile(path.join(root, 'data/extensions.json'), 'utf8'));
-const siteUrl = process.env.SITE_URL ? process.env.SITE_URL.replace(/\/*$/, '/') : '';
+// GitHub Pages serves every site over HTTPS, even when configure-pages still
+// reports an http:// base URL for a custom domain.
+const siteUrl = process.env.SITE_URL ? process.env.SITE_URL.replace(/^http:\/\//, 'https://').replace(/\/*$/, '/') : '';
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 const RECENT_RELEASES = 6;
 
