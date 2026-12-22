@@ -21,6 +21,7 @@ export const strings = {
     },
     switchTo: { href: 'fr/', label: 'Français', lang: 'fr', code: 'FR' },
     homeHref: 'https://alexissantin.com/en/',
+    contactHref: 'https://alexissantin.com/en/contact/',
     hero: {
       eyebrow: 'EspoCRM extensions',
       title: 'Extensions that make EspoCRM nicer to use every day.',
@@ -54,7 +55,7 @@ export const strings = {
       kicker: 'Custom work',
       title: 'Need a custom extension or a tailored EspoCRM?',
       lead: 'I build these extensions, and I adapt EspoCRM to teams: custom extensions, data imports, dashboards, an AI assistant. Free 15-minute assessment: tell me what is holding you back, and leave with 2 or 3 concrete next steps.',
-      book: 'Book my free assessment',
+      book: 'Request my free assessment',
       work: 'See my work',
     },
     releases: {
@@ -105,6 +106,7 @@ export const strings = {
     },
     switchTo: { href: '../', label: 'English', lang: 'en', code: 'EN' },
     homeHref: 'https://alexissantin.com/',
+    contactHref: 'https://alexissantin.com/contact/',
     hero: {
       eyebrow: 'Extensions pour EspoCRM',
       title: 'Des extensions qui rendent EspoCRM plus agréable au quotidien.',
@@ -138,7 +140,7 @@ export const strings = {
       kicker: 'Sur mesure',
       title: 'Besoin d’une extension ou d’un EspoCRM sur mesure ?',
       lead: 'Je développe ces extensions, et j’adapte EspoCRM aux équipes : extensions sur mesure, imports de données, tableaux de bord, assistant IA. Diagnostic gratuit de 15 minutes : vous me dites ce qui vous freine, et vous repartez avec 2 ou 3 pistes concrètes.',
-      book: 'Réserver mon diagnostic gratuit',
+      book: 'Demander mon diagnostic gratuit',
       work: 'Voir mes réalisations',
     },
     releases: {

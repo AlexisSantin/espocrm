@@ -228,7 +228,7 @@ ${head.join('\n')}
       <a href="${t.nav.aboutHref}">${esc(t.nav.about)}</a>
       <a class="nav-lang" href="${t.switchTo.href}" hreflang="${t.switchTo.lang}" lang="${t.switchTo.lang}" aria-label="${esc(t.switchTo.label)}">${esc(t.switchTo.code)}</a>
     </nav>
-    <a class="btn btn-dark btn-sm header-cta" href="https://cal.com/alexissantin/15min">${esc(t.nav.book)}</a>
+    <a class="btn btn-dark btn-sm header-cta" href="${t.contactHref}">${esc(t.nav.book)}</a>
   </div>
 </header>
 
@@ -281,7 +281,7 @@ ${head.join('\n')}
         <p class="section-lead">${esc(t.custom.lead)}</p>
       </div>
       <div class="actions">
-        <a class="btn btn-accent" href="https://cal.com/alexissantin/15min">${esc(t.custom.book)}</a>
+        <a class="btn btn-accent" href="${t.contactHref}">${esc(t.custom.book)}</a>
         <a class="btn btn-outline" href="${t.nav.workHref}">${esc(t.custom.work)}</a>
       </div>
     </div>
