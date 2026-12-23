@@ -17,7 +17,7 @@ export const strings = {
       catalogue: 'CRM<span class="nav-long"> extensions</span>',
       about: 'About',
       aboutHref: '/en/about/',
-      book: 'Free assessment',
+      book: 'Contact',
     },
     switchTo: { href: 'fr/', label: 'Français', lang: 'fr', code: 'FR' },
     homeHref: 'https://alexissantin.com/en/',
@@ -54,8 +54,8 @@ export const strings = {
     custom: {
       kicker: 'Custom work',
       title: 'Need a custom extension or a tailored EspoCRM?',
-      lead: 'I build these extensions, and I adapt EspoCRM to teams: custom extensions, data imports, dashboards, an AI assistant. Free 15-minute assessment: tell me what is holding you back, and leave with 2 or 3 concrete next steps.',
-      book: 'Request my free assessment',
+      lead: 'I build these extensions, and I adapt EspoCRM to teams: custom extensions, data imports, dashboards, an AI assistant.',
+      book: 'Contact me',
       work: 'See my work',
     },
     releases: {
@@ -102,7 +102,7 @@ export const strings = {
       catalogue: '<span class="nav-long">Extensions </span>CRM',
       about: 'À propos',
       aboutHref: '/a-propos/',
-      book: 'Diagnostic gratuit',
+      book: 'Contact',
     },
     switchTo: { href: '../', label: 'English', lang: 'en', code: 'EN' },
     homeHref: 'https://alexissantin.com/',
@@ -139,8 +139,8 @@ export const strings = {
     custom: {
       kicker: 'Sur mesure',
       title: 'Besoin d’une extension ou d’un EspoCRM sur mesure ?',
-      lead: 'Je développe ces extensions, et j’adapte EspoCRM aux équipes : extensions sur mesure, imports de données, tableaux de bord, assistant IA. Diagnostic gratuit de 15 minutes : vous me dites ce qui vous freine, et vous repartez avec 2 ou 3 pistes concrètes.',
-      book: 'Demander mon diagnostic gratuit',
+      lead: 'Je développe ces extensions, et j’adapte EspoCRM aux équipes : extensions sur mesure, imports de données, tableaux de bord, assistant IA.',
+      book: 'Me contacter',
       work: 'Voir mes réalisations',
     },
     releases: {
