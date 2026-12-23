@@ -221,14 +221,21 @@ ${head.join('\n')}
 <header class="site-header">
   <div class="container">
     <a class="brand" href="${t.homeHref}"><span class="brand-mark" aria-hidden="true">AS</span>${esc(data.author)}</a>
-    <nav class="site-nav" aria-label="${esc(t.nav.label)}">
+    <nav class="site-nav" id="menu" popover aria-label="${esc(t.nav.label)}">
       <a href="${t.nav.servicesHref}">${esc(t.nav.services)}</a>
-      <a href="${t.nav.workHref}">${esc(t.nav.work)}</a>
-      <a href="./" aria-current="page">${t.nav.catalogue}</a>
+      <a href="${t.nav.troyesHref}">${esc(t.nav.troyes)}</a>
+      <div class="nav-more">
+        <button class="nav-toggle is-current" type="button" popovertarget="nav-work">${esc(t.nav.work)}<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7"></path></svg></button>
+        <p class="nav-group">${esc(t.nav.work)}</p>
+        <div class="nav-sub" id="nav-work" popover>
+${t.nav.workItems.map(([href, name, note]) => `          <a href="${href}"${href === './' ? ' aria-current="page"' : ''}>${esc(name)}${note ? `<span>${esc(note)}</span>` : ''}</a>`).join('\n')}
+        </div>
+      </div>
       <a href="${t.nav.aboutHref}">${esc(t.nav.about)}</a>
-      <a class="nav-lang" href="${t.switchTo.href}" hreflang="${t.switchTo.lang}" lang="${t.switchTo.lang}" aria-label="${esc(t.switchTo.label)}">${esc(t.switchTo.code)}</a>
+      <a class="nav-lang" href="${t.switchTo.href}" hreflang="${t.switchTo.lang}" lang="${t.switchTo.lang}" aria-label="${esc(t.switchTo.code)}, ${esc(t.switchTo.label)}">${esc(t.switchTo.code)}</a>
     </nav>
     <a class="btn btn-dark btn-sm header-cta" href="${t.contactHref}">${esc(t.nav.book)}</a>
+    <button class="menu-button" type="button" popovertarget="menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>Menu</button>
   </div>
 </header>
 

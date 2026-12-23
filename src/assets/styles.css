@@ -261,26 +261,125 @@ dl {
   flex-wrap: wrap;
   align-items: center;
   gap: 4px 26px;
-  margin-left: auto;
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0 0 0 auto;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: none;
+  color: var(--ink);
   font-size: 15px;
 }
 
-.site-nav a:not(.btn) {
+.site-nav a:not(.btn),
+.nav-toggle {
   padding: 12px 0;
   color: var(--ink);
   text-decoration: none;
   text-underline-offset: 6px;
 }
 
-.site-nav a:not(.btn):hover {
+.site-nav a:not(.btn):hover,
+.nav-toggle:hover {
   color: var(--accent);
 }
 
-.site-nav a[aria-current] {
+.site-nav a[aria-current],
+.nav-toggle.is-current {
   color: var(--accent);
   font-weight: 600;
   text-decoration: underline;
   text-decoration-thickness: 2px;
+}
+
+/* Submenu and phone menu: popovers, opened and closed by the browser itself
+   (Escape, click outside), without any script. */
+.nav-toggle,
+.menu-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  cursor: pointer;
+}
+
+.nav-more {
+  anchor-name: --nav-more;
+}
+
+.nav-toggle svg {
+  transition: transform 0.15s;
+}
+
+.nav-more:has(:popover-open) .nav-toggle svg {
+  transform: rotate(180deg);
+}
+
+.nav-group,
+.menu-button {
+  display: none;
+}
+
+.nav-sub {
+  position: absolute;
+  inset: 68px max(24px, calc(50vw - 330px)) auto auto;
+  width: 300px;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 18px 44px -16px rgb(0 0 0 / 0.28);
+}
+
+@supports (top: anchor(bottom)) {
+  .nav-sub {
+    position-anchor: --nav-more;
+    inset: anchor(bottom) auto auto calc(anchor(left) - 20px);
+    margin-top: 4px;
+  }
+}
+
+.site-nav .nav-sub a:not(.btn) {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.site-nav .nav-sub a:not(.btn):hover {
+  background: var(--surface);
+}
+
+.nav-sub span {
+  display: inline-block;
+  width: 100%;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* Browsers without popovers: the submenu opens on hover and on focus */
+@supports not selector(:popover-open) {
+  .nav-more {
+    position: relative;
+  }
+
+  .nav-sub {
+    inset: 100% auto auto -20px;
+    display: none;
+  }
+
+  .nav-more:is(:hover, :focus-within) .nav-sub {
+    display: block;
+  }
 }
 
 .site-nav .nav-lang {
@@ -289,32 +388,114 @@ dl {
   letter-spacing: 0.04em;
 }
 
-/* Tablets and phones: logo and booking button on the first line, the menu
-   on the second (same rules as the homepage's site.css). */
-@media (max-width: 900px) {
+/* Tablets and phones: logo, contact and a "Menu" button that opens every link. */
+@media (max-width: 899px) {
+  .site-header .container {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
   .header-cta {
     margin-left: auto;
   }
 
+  .menu-button {
+    display: inline-flex;
+    min-height: 44px;
+    padding: 0 0 0 10px;
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .nav-group {
+    display: block;
+    padding: 12px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
   .site-nav {
-    order: 3;
+    position: absolute;
+    inset: 77px 0 auto;
+    display: none;
     width: 100%;
-    margin-left: 0;
-    gap: 0 22px;
+    max-width: none;
+    margin: 0;
+    padding: 8px 28px 24px;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+    box-shadow: 0 24px 40px -20px rgb(0 0 0 / 0.3);
+    font-size: 18px;
+  }
+
+  .site-nav:popover-open {
+    display: block;
+  }
+
+  .site-nav::backdrop {
+    background: rgb(22 22 26 / 0.35);
   }
 
   .site-nav a:not(.btn) {
-    padding: 10px 0;
+    display: block;
+    padding: 11px 0;
+  }
+
+  .nav-sub {
+    position: static;
+    display: block;
+    width: auto;
+    margin: 0;
+    padding: 0 0 8px;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .site-nav .nav-sub a:not(.btn) {
+    padding: 9px 0 9px 16px;
+    border-left: 2px solid var(--line);
+    border-radius: 0;
+    font-size: 17px;
+    font-weight: 500;
+  }
+
+  .site-nav .nav-lang {
+    font-size: 16px;
+  }
+
+  @supports not selector(:popover-open) {
+    .menu-button {
+      display: none;
+    }
+
+    .site-header .container {
+      flex-wrap: wrap;
+    }
+
+    .site-nav {
+      position: static;
+      display: block;
+      order: 3;
+      padding: 0;
+      border: 0;
+      box-shadow: none;
+    }
   }
 }
 
 @media (max-width: 560px) {
-  .site-header .container {
-    column-gap: 12px;
+  .site-nav {
+    padding-inline: 20px;
   }
 
   .brand {
-    gap: 10px;
+    gap: 8px;
     font-size: 17px;
   }
 
@@ -322,21 +503,15 @@ dl {
     padding: 0 14px;
     font-size: 14px;
   }
-
-  .site-nav {
-    gap: 0 14px;
-    font-size: 14px;
-  }
-
-  .nav-long {
-    display: none;
-  }
 }
 
-@media (max-width: 400px) {
-  .site-nav {
-    gap: 0 12px;
-    font-size: 13.5px;
+@media (max-width: 359px) {
+  .brand {
+    font-size: 15px;
+  }
+
+  .brand-mark {
+    display: none;
   }
 }
 
